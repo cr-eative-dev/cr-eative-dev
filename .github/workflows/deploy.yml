@@ -5,6 +5,9 @@ on:
     branches:
       - main
 
+  # Start by hand when GitHub has paused the schedule
+  workflow_dispatch:
+
   schedule:
     # Schedule to run at 00:00 and 12:00 every day
     - cron: '0 0,12 * * *'
