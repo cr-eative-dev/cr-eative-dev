@@ -2,7 +2,7 @@ import type { Year } from './worker';
 
 const BP_MEDIUM = 550;
 const BP_LARGE = 700;
-const BODY_COPY = `Product engineer at peaq. I build AI agents, evals, developer tools and robotics demos.`;
+const BODY_COPY = `Product engineer. I build AI agents, evals, developer tools and robotics demos.`;
 
 interface Props {
   width?: number;

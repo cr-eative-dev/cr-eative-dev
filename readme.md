@@ -29,5 +29,5 @@
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cr-eative-dev.wild-mud-eaff.workers.dev/?section=main&theme=dark">
-  <img src="https://cr-eative-dev.wild-mud-eaff.workers.dev/?section=main&theme=light" alt="Product engineer at peaq. I build AI agents, evals, developer tools and robotics demos." width="100%" height="290" align="left">
+  <img src="https://cr-eative-dev.wild-mud-eaff.workers.dev/?section=main&theme=light" alt="Product engineer. I build AI agents, evals, developer tools and robotics demos." width="100%" height="290" align="left">
 </picture>
