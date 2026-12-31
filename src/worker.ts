@@ -19,9 +19,9 @@ const worker: ExportedHandler = {
     if (section === 'top') {
       const { contributions } = data;
       content = top({ height: 20, contributions, theme });
-    } else if (section === 'link-website') {
+    } else if (section === 'link-github') {
       const index = Number(searchParams.get('i')) ?? 0;
-      content = link({ height: 18, width: 100, index, theme })('Website');
+      content = link({ height: 18, width: 100, index, theme })('GitHub');
     } else if (section === 'link-twitter') {
       const index = Number(searchParams.get('i')) ?? 0;
       content = link({ height: 18, width: 100, index, theme })('Twitter');
